@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nombreComun": "Periquito del aguacate",
+    "nombreCientifico": "Metcalfiella monograma",
+    "orden": "Hemiptera",
+    "familia": "Cicadellidae",
+    "danos": "Provoca daño en hojas y brotes por oviposición.",
+    "cultivos": "Aguacate",
+    "tipoDano": "Secado de ramas, daño foliar"
+  },
+  {
+    "id": 2,
+    "nombreComun": "Gallina ciega",
+    "nombreCientifico": "Phyllophaga spp.",
+    "orden": "Coleoptera",
+    "familia": "Scarabaeidae",
+    "danos": "Las larvas dañan raíces provocando marchitez.",
+    "cultivos": "Maíz, pastos",
+    "tipoDano": "Plantas débiles o muertas"
+  },
+  {
+    "id": 3,
+    "nombreComun": "Gusano cogollero",
+    "nombreCientifico": "Spodoptera frugiperda",
+    "orden": "Lepidoptera",
+    "familia": "Noctuidae",
+    "danos": "Destruye hojas y cogollo.",
+    "cultivos": "Maíz",
+    "tipoDano": "Perforaciones y hojas dañadas"
+  },
+  {
+    "id": 4,
+    "nombreComun": "Chinche café",
+    "nombreCientifico": "Euschistus spp.",
+    "orden": "Hemiptera",
+    "familia": "Pentatomidae",
+    "danos": "Succiona savia de vainas.",
+    "cultivos": "Frijol",
+    "tipoDano": "Deformación de semillas"
+  },
+  {
+    "id": 5,
+    "nombreComun": "Oruga de la polilla esfinge",
+    "nombreCientifico": "Manduca spp.",
+    "orden": "Lepidoptera",
+    "familia": "Sphingidae",
+    "danos": "Consume grandes cantidades de hojas.",
+    "cultivos": "Tomate, tabaco",
+    "tipoDano": "Defoliación severa"
+  },
+  {
+    "id": 6,
+    "nombreComun": "Escarabajo ampolla",
+    "nombreCientifico": "Epicauta spp.",
+    "orden": "Coleoptera",
+    "familia": "Meloidae",
+    "danos": "Consume hojas.",
+    "cultivos": "Alfalfa, frijol",
+    "tipoDano": "defoliacion"
+  },
+  {
+    "id": 7,
+    "nombreComun": "Mariposa gigante",
+    "nombreCientifico": "Papilio cresphontes",
+    "orden": "Lepidoptera",
+    "familia": "Papilionidae",
+    "danos": "Las larvas consumen hojas.",
+    "cultivos": "Cítricos",
+    "tipoDano": "Defoliación"
+  },
+  {
+    "id": 8,
+    "nombreComun": "Azotador",
+    "nombreCientifico": "Acharia stimulea",
+    "orden": "Lepidoptera",
+    "familia": "Limacodidae",
+    "danos": "Consume hojas.",
+    "cultivos": "Diversos cultivos",
+    "tipoDano": "Daño foliar"
+  },
+  {
+    "id": 9,
+    "nombreComun": "Avispa de la semilla de anona",
+    "nombreCientifico": "Bephratelloides spp.",
+    "orden": "Hymenoptera",
+    "familia": "Eurytomidae",
+    "danos": "Daña semillas y frutos.",
+    "cultivos": "Anona",
+    "tipoDano": "Frutos dañados"
+  },
+  {
+    "id": 10,
+    "nombreComun": "Chinches",
+    "nombreCientifico": "Leptoglossus spp.",
+    "orden": "Hemiptera",
+    "familia": "Coreidae",
+    "danos": "Succiona savia.",
+    "cultivos": "Tomate, chile",
+    "tipoDano": "Deformación de frutos"
+  },
+  {
+    "id": 11,
+    "nombreComun": "Gusano barrenador",
+    "nombreCientifico": "Heilipus lauri",
+    "orden": "Coleoptera",
+    "familia": "Curculionidae",
+    "danos": "Perfora frutos.",
+    "cultivos": "Aguacate",
+    "tipoDano": "Frutos dañados"
+  },
+  {
+    "id": 12,
+    "nombreComun": "Conchuela",
+    "nombreCientifico": "Epilachna varivestis",
+    "orden": "Coleoptera",
+    "familia": "Coccinellidae",
+    "danos": "Consume hojas.",
+    "cultivos": "Frijol",
+    "tipoDano": "Defoliación"
+  },
+  {
+    "id": 13,
+    "nombreComun": "Gusano de la polilla io",
+    "nombreCientifico": "Automeris io",
+    "orden": "Lepidoptera",
+    "familia": "Saturniidae",
+    "danos": "Defoliación.",
+    "cultivos": "Diversos cultivos",
+    "tipoDano": "Daño foliar"
+  },
+  {
+    "id": 14,
+    "nombreComun": "Chapulín",
+    "nombreCientifico": "Sphenarium spp.",
+    "orden": "Orthoptera",
+    "familia": "Acrididae",
+    "danos": "Consume hojas.",
+    "cultivos": "Maíz, pastos",
+    "tipoDano": "Defoliación"
+  },
+  {
+    "id": 15,
+    "nombreComun": "Gusano cortador de maíz",
+    "nombreCientifico": "Agrotis spp.",
+    "orden": "Lepidoptera",
+    "familia": "Noctuidae",
+    "danos": "Corta plantas jóvenes.",
+    "cultivos": "Maíz",
+    "tipoDano": "Plantas cortadas"
+  }
+]

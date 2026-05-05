@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plagas</title>
+
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        display: flex;
+    }
+
+    /* MENÚ */
+    #lista {
+        width: 250px;
+        background: #2c3e50;
+        color: white;
+        height: 100vh;
+        padding: 0;
+        margin: 0;
+    }
+
+    #lista li {
+        list-style: none;
+        padding: 12px;
+        border-bottom: 1px solid #444;
+        cursor: pointer;
+    }
+
+    #lista li:hover {
+        background: #34495e;
+    }
+
+    /* CONTENIDO */
+    #detalle {
+        flex: 1;
+        padding: 20px;
+        background: #ecf0f1;
+    }
+
+    h1 {
+        position: fixed;
+        width: 100%;
+        background: #3498db;
+        color: white;
+        margin: 0;
+        padding: 15px;
+    }
+
+    #lista {
+        margin-top: 60px;
+    }
+
+    #detalle {
+        margin-top: 60px;
+    }
+    </style>
+</head>
+
+<body>
+
+<h1>Plagas</h1>
+
+<ul id="lista"></ul>
+
+<div id="detalle">
+    <p>Selecciona una plaga</p>
+</div>
+
+<script>
+const lista = document.getElementById("lista");
+const detalle = document.getElementById("detalle");
+
+fetch("plagas.json")
+.then(res => res.json())
+.then(plagas => {
+
+    plagas.forEach(p => {
+        const li = document.createElement("li");
+        li.textContent = p.nombreComun;
+
+        li.onclick = () => {
+            detalle.innerHTML = `
+                <h2>${p.nombreComun}</h2>
+
+                <p><b>Nombre científico:</b> ${p.nombreCientifico}</p>
+                <p><b>Orden:</b> ${p.orden}</p>
+                <p><b>Familia:</b> ${p.familia}</p>
+
+                <h3>Daños</h3>
+                <p>${p.danos}</p>
+
+                <h3>Cultivos</h3>
+                <p>${p.cultivos}</p>
+
+                <h3>Tipo de daño</h3>
+                <p>${p.tipoDano}</p>
+            `;
+        };
+
+        lista.appendChild(li);
+    });
+
+});
+</script>
+
+</body>
+</html>
